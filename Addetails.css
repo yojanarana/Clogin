@@ -1,0 +1,123 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4ff;
+    margin: 0;
+    padding: 0;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 25px;
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+
+.title {
+    margin: 0;
+    color: #4a4ae6;
+}
+
+.cancel-btn {
+    background: #4a4ae6;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h3 {
+    margin-top: 0;
+    color: #4a4ae6;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.input-group {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+textarea {
+    height: 90px;
+    resize: vertical;
+}
+
+.save-btn {
+    width: 100%;
+    background: #4a4ae6;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.entry-card {
+    background: #fff;
+    padding: 18px;
+    border-radius: 10px;
+    margin-top: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.entry-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.status-badge {
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    color: white;
+}
+
+.pending { background: #e6b800; }
+.completed { background: #28a745; }
+.progress { background: #007bff; }
+
+.icon-btn {
+    cursor: pointer;
+    padding: 6px;
+    border: none;
+    background: none;
+    font-size: 18px;
+    color: #444;
+}
+
+.list-title {
+    margin-top: 40px;
+    color: #333;
+}

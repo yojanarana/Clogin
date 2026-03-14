@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: #eef3ff;
+}
+.top-nav { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 12px 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.top-nav .left {
+    display: flex;
+    align-items: center;
+    gap: 1px;
+}
+
+.top-nav .icon {
+    font-size: 30px;
+}
+
+.top-nav .right .btn {
+    padding: 8px 16px;
+    border-radius: 6px;
+    margin-left: 8px;
+    text-decoration: none;
+    color: #fff;
+}
+
+.home { background: #4a4fff; }
+.logout { background: #ff3d3d; }
+
+.container {
+    width: 85%;
+    margin: 30px auto;
+    background: #f9fbff;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.header-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.header-section h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.add-btn {
+    padding: 10px 18px;
+    background: #4a4fff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.log-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.log-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.status {
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 50px;
+    color: white;
+}
+
+.completed { background: #4caf50; }
+.inprogress { background: #2980ff; }
+
+.details {
+    margin-top: 10px;
+    color: #444;
+    display: flex;
+    gap: 20px;
+}
+
+.actions {
+    text-align: right;
+    margin-top: 12px;
+}
+
+.actions button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 18px;
+    margin-left: 10px;
+}
+
+.stats {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.stat-box {
+    width: 23%;
+    background: #ffffff;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.07);
+}
+
+.green { background: #d8ffe4; }
+.blue { background: #dce7ff; }
+.purple { background: #eee1ff; }
